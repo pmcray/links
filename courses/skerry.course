@@ -1,0 +1,228 @@
+# The Outer Skerries: eighteen holes, one small island each.
+# Coordinates are yards. x runs right, z runs up the hole. See docs/COURSES.md.
+course "The Outer Skerries"
+
+hole "Slipway" par 4
+route 0,0 0,190 22,372
+fairway 95 345 46
+green 14 17 10
+pin 3 4
+bunker 28 232 7 11 10
+bunker 2 352 8 5 -20
+bunker 42 366 5 8 0
+island 95
+relief 5
+trees 90
+
+hole "Otter's Elbow" par 4
+route 0,0 -4,205 78,345
+fairway 105 340 40
+green 13 15 50
+pin -4 2
+bunker -32 222 9 14 15
+bunker 62 322 7 5 40
+pond 58 215 30 24 20
+island 88
+relief 7
+trees 130
+
+hole "Gannet" par 3
+route 0,0 6,90 0,164
+green 15 12 0
+pin 5 -2
+bunker -19 154 5 9 10
+bunker 13 146 7 4 0
+pond -2 92 62 27 5
+island 66
+relief 6
+trees 50
+
+hole "The Long Strand" par 5
+route 0,0 -18,215 14,390 -8,528
+fairway 95 495 50
+green 15 18 -10
+pin -5 6
+bunker 14 238 6 12 0
+bunker -40 262 8 8 0
+bunker 38 425 9 13 15
+bunker -29 512 6 9 0
+bunker 14 516 6 6 0
+island 86
+relief 6
+trees 110
+
+hole "Peat Cutter" par 4
+route 0,0 12,210 -6,398
+fairway 100 370 42
+green 13 15 0
+pin 2 -5
+bunker 38 246 7 13 -10
+bunker -28 392 6 9 0
+pond -46 262 20 38 10
+island 100
+relief 9
+trees 170
+
+hole "Whalebone" par 4
+route 0,0 10,185 -70,320
+fairway 100 312 38
+green 15 12 -40
+pin 5 2
+bunker 34 205 9 12 0
+bunker -44 306 7 5 -30
+bunker -84 304 6 6 0
+island 82
+relief 8
+trees 120
+
+hole "Lantern" par 3
+route 0,0 -4,100 6,198
+green 14 18 5
+pin -2 7
+bunker -17 186 5 11 0
+bunker 27 194 6 9 5
+island 72
+relief 10
+trees 80
+
+hole "Two Tides" par 5
+route 0,0 26,200 -34,370 6,512
+fairway 95 480 44
+green 16 14 20
+pin 5 3
+bunker 58 224 8 14 0
+bunker -60 380 8 12 0
+bunker 26 498 6 7 0
+pond -34 236 32 20 -10
+pond 46 392 34 20 15
+island 92
+relief 6
+trees 100
+
+hole "Harbourmaster" par 4
+route 0,0 -14,220 10,421
+fairway 100 392 44
+green 15 17 0
+pin -4 -4
+bunker -42 238 8 13 0
+bunker 18 262 6 9 0
+bunker -12 410 6 8 0
+bunker 33 416 6 8 0
+island 90
+relief 7
+trees 130
+
+hole "Cairn" par 4
+route 0,0 4,200 -20,388
+fairway 95 360 40
+green 13 16 -10
+pin 3 5
+bunker 30 228 7 11 0
+bunker -36 372 6 7 0
+bunker -4 370 6 6 0
+island 98
+relief 13
+trees 150
+
+hole "Eider" par 3
+route 0,0 0,70 4,138
+green 12 11 0
+pin -3 2
+bunker 4 123 9 4 0
+bunker -14 141 4 7 0
+bunker 21 141 4 7 0
+pond 30 80 26 22 0
+island 58
+relief 5
+trees 40
+
+hole "Smuggler's Run" par 5
+route 0,0 -10,230 64,392 130,500
+fairway 100 505 44
+green 14 17 35
+pin 2 6
+bunker -44 252 10 13 0
+bunker 26 268 6 10 20
+bunker 96 478 8 6 40
+bunker 138 476 5 8 20
+pond 96 356 30 34 30
+island 84
+relief 8
+trees 140
+
+hole "Longhouse" par 4
+route 0,0 0,220 -16,434
+fairway 95 405 48
+green 16 18 0
+pin 0 7
+bunker -34 246 7 12 0
+bunker 32 272 7 12 0
+bunker 9 418 6 9 0
+island 92
+relief 7
+trees 120
+
+hole "Kelpie" par 4
+route 0,0 -14,165 40,308
+fairway 90 292 36
+green 12 14 20
+pin 4 -2
+bunker -44 188 9 12 0
+bunker 23 292 6 5 30
+bunker 58 304 5 8 0
+pond 38 190 32 28 0
+island 80
+relief 7
+trees 110
+
+hole "Blowhole" par 3
+route 0,0 -6,90 -2,181
+green 16 13 0
+pin -6 1
+bunker 18 168 7 6 0
+bunker -24 176 5 9 0
+pond -24 108 44 30 0
+island 64
+relief 9
+trees 50
+
+hole "Midnight Sun" par 4
+route 0,0 22,205 -4,405
+fairway 100 378 42
+green 14 16 0
+pin 4 5
+bunker 56 232 9 13 0
+bunker -2 240 6 11 0
+bunker -24 396 6 9 0
+bunker 17 390 6 6 0
+island 94
+relief 9
+trees 160
+
+hole "Selkie's Bend" par 5
+route 0,0 12,215 -52,385 -138,482
+fairway 95 500 46
+green 15 15 -45
+pin -4 4
+bunker 46 240 9 14 0
+bunker -20 296 7 9 0
+bunker -106 476 7 5 -45
+bunker -142 460 5 7 0
+pond -92 352 34 30 0
+island 88
+relief 7
+trees 130
+
+hole "Last Ferry" par 4
+route 0,0 -8,205 24,414
+fairway 95 380 46
+green 17 16 0
+pin 6 -3
+bunker -42 232 9 13 0
+bunker 26 250 6 11 0
+bunker 0 406 5 8 0
+bunker 47 410 5 8 0
+pond 30 336 36 15 -5
+island 92
+relief 6
+trees 110
